@@ -131,7 +131,7 @@ services:
       - nextcloud-aio
 
   nextcloud-aio-notify-push:
-    image: ghcr.io/nextcloud-releases/aio-notify-push:latest@sha256:cfdc0a496b3f45a75ee2f425c43939d7707147438ff09e900ed5f4540f1da5f4
+    image: ghcr.io/nextcloud-releases/aio-notify-push:latest@sha256:8041ba530354af968fd80793f041ff623c3bcc2815cee0f02f2a1a4ecc9068b0
     container_name: nc-notify-push
     restart: unless-stopped
     depends_on:
